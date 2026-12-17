@@ -1,8 +1,8 @@
 class Holdhue < Formula
   desc "Read the color of anything you hold to your MacBook's screen, with the camera off"
   homepage "https://github.com/Rishikhesh/holdhue"
-  url "https://github.com/Rishikhesh/holdhue/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "3c1b24b63ccf5dc06254f68f88b1b13389a7c9009d25fb1832044694c2f5ff7e"
+  url "https://github.com/Rishikhesh/holdhue/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "01c423772d6be416a5331eda3de1042cd49959cba340235416e3b5010fae5252"
   license "MIT"
 
   depends_on :macos
